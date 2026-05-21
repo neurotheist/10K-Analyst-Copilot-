@@ -206,14 +206,3 @@ evals/                         Benchmark and evaluation runner
 tests/                         Unit tests
 ```
 
-## Notes and limitations
-
-- This is an educational/portfolio project, not investment advice.
-- LLM output should always be checked against cited chunks.
-- XBRL concepts vary by company and sector; some ratios can be missing or not meaningful.
-- Banks require bank-specific metrics; use the bank metrics tool for NIM, efficiency ratio, loan-to-deposit ratio, provision rate, and ROTCE.
-- The first search-index build is slow because embedding and reranking models are downloaded.
-
-## CV-ready description
-
-> Built a tool-augmented RAG system for financial analysis combining SEC filing ingestion, XBRL extraction, hybrid retrieval, deterministic financial tools, and structured analyst memo generation with citation verification.
