@@ -1,0 +1,30 @@
+# Watchlist: companies to ingest
+# Add/remove tickers here, then re-run: python scripts/ingest_watchlist.py
+
+sector: "Banks"
+description: "Top 10 US bank holding companies by assets"
+
+companies:
+  - ticker: JPM
+    name: JPMorgan Chase
+  - ticker: BAC
+    name: Bank of America
+  - ticker: WFC
+    name: Wells Fargo
+  - ticker: C
+    name: Citigroup
+  - ticker: GS
+    name: Goldman Sachs
+  - ticker: MS
+    name: Morgan Stanley
+  - ticker: USB
+    name: U.S. Bancorp
+  - ticker: PNC
+    name: PNC Financial Services
+  - ticker: TFC
+    name: Truist Financial
+  - ticker: COF
+    name: Capital One
+
+# How many years of 10-K filings to download
+years: 3

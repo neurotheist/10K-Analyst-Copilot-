@@ -1,0 +1,3 @@
+{"id":"sample_nvda_snapshot","type":"numeric","question":"What was NVDA's net margin in 2024?","expected_answer_contains":["net margin","2024"],"expected_tools":["get_financial_snapshot"],"expected_citations":[]}
+{"id":"sample_dupont","type":"tool","question":"Why did NVDA's ROE change?","expected_answer_contains":["ROE","DuPont"],"expected_tools":["analyze_dupont"],"expected_citations":[]}
+{"id":"sample_comparison","type":"multi_tool","question":"Compare NVDA and AMD in 2024 on profitability.","expected_answer_contains":["NVDA","AMD"],"expected_tools":["compare_peers"],"expected_citations":[]}

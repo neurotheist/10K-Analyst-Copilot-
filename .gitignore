@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# Local SEC data and model-generated outputs
+data/cache/
+data/raw/
+data/search_index/
+memos/*.md
+memos/*.json
+evals/results_*.md
