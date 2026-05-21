@@ -15,7 +15,7 @@ from src.data import get_data_store
 
 
 st.set_page_config(page_title="10-K Analyst Copilot", page_icon="📊", layout="wide")
-st.title("📊 10-K Analyst Copilot")
+st.title("10-K Analyst Copilot")
 st.caption("Tool-augmented RAG over SEC 10-K filings and XBRL financial facts.")
 
 
